@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title description">
+  <title id="title">The RAG process</title>
+  <desc id="description">Documents are indexed and stored in a vector database. When a question arrives, the system retrieves relevant passages and gives them to a language model as context.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#a58bff" />
+      <stop offset="1" stop-color="#ff6248" />
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#b9a2ff" />
+    </marker>
+  </defs>
+  <rect width="1200" height="620" fill="#15131a" />
+  <path d="M0 0H1200V5H0Z" fill="url(#accent)" />
+  <text x="64" y="58" fill="#c5b4ff" font-family="DM Sans,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing="2">RAG · RETRIEVAL-AUGMENTED GENERATION</text>
+  <text x="64" y="101" fill="#f7f4fb" font-family="DM Sans,Segoe UI,sans-serif" font-size="31" font-weight="600">From documents to answers</text>
+  <text x="64" y="130" fill="#aaa2b0" font-family="DM Sans,Segoe UI,sans-serif" font-size="16">Prepare knowledge, retrieve relevant passages, give the model context.</text>
+
+  <circle cx="76" cy="177" r="14" fill="#302743" stroke="#a58bff" />
+  <text x="76" y="182" text-anchor="middle" fill="#e2d9ff" font-family="DM Sans,Segoe UI,sans-serif" font-size="12" font-weight="700">01</text>
+  <text x="101" y="182" fill="#e8e2ef" font-family="DM Sans,Segoe UI,sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">PREPARE THE KNOWLEDGE BASE</text>
+
+  <g fill="#211d28" stroke="#40364c" stroke-width="1.5">
+    <rect x="64" y="202" width="244" height="132" rx="12" />
+    <rect x="340" y="202" width="244" height="132" rx="12" />
+    <rect x="616" y="202" width="244" height="132" rx="12" />
+    <rect x="892" y="202" width="244" height="132" rx="12" />
+  </g>
+  <g stroke="#b9a2ff" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M311 268H331" />
+    <path d="M587 268H607" />
+    <path d="M863 268H883" />
+  </g>
+  <g font-family="DM Sans,Segoe UI,sans-serif">
+    <text x="84" y="230" fill="#b9a2ff" font-size="12" font-weight="700">01 / INPUT</text>
+    <text x="84" y="265" fill="#f7f4fb" font-size="20" font-weight="600">Documents</text>
+    <text x="84" y="297" fill="#aaa2b0" font-size="14">PDFs · Wikis · Handbooks</text>
+    <text x="360" y="230" fill="#b9a2ff" font-size="12" font-weight="700">02 / CHUNKING</text>
+    <text x="360" y="265" fill="#f7f4fb" font-size="20" font-weight="600">Text chunks</text>
+    <text x="360" y="297" fill="#aaa2b0" font-size="14">split into useful passages</text>
+    <text x="636" y="230" fill="#b9a2ff" font-size="12" font-weight="700">03 / EMBEDDINGS</text>
+    <text x="636" y="265" fill="#f7f4fb" font-size="20" font-weight="600">Embeddings</text>
+    <text x="636" y="297" fill="#aaa2b0" font-size="14">text mapped to search vectors</text>
+    <text x="912" y="230" fill="#b9a2ff" font-size="12" font-weight="700">04 / INDEX</text>
+    <text x="912" y="265" fill="#f7f4fb" font-size="20" font-weight="600">Vector database</text>
+    <text x="912" y="297" fill="#aaa2b0" font-size="14">vectors + text + metadata</text>
+  </g>
+
+  <path d="M1014 335V371H506V451" fill="none" stroke="#806fa2" stroke-width="1.5" stroke-dasharray="5 6" marker-end="url(#arrow)" />
+  <circle cx="76" cy="410" r="14" fill="#302743" stroke="#ff806b" />
+  <text x="76" y="415" text-anchor="middle" fill="#ffe0d8" font-family="DM Sans,Segoe UI,sans-serif" font-size="12" font-weight="700">02</text>
+  <text x="101" y="415" fill="#e8e2ef" font-family="DM Sans,Segoe UI,sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">ANSWER A QUESTION</text>
+
+  <g fill="#211d28" stroke="#40364c" stroke-width="1.5">
+    <rect x="48" y="460" width="168" height="120" rx="12" />
+    <rect x="235" y="460" width="168" height="120" rx="12" />
+    <rect x="422" y="460" width="168" height="120" rx="12" />
+    <rect x="609" y="460" width="168" height="120" rx="12" />
+    <rect x="796" y="460" width="168" height="120" rx="12" />
+    <rect x="983" y="460" width="168" height="120" rx="12" />
+  </g>
+  <g stroke="#ff806b" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M219 520H226" />
+    <path d="M406 520H413" />
+    <path d="M593 520H600" />
+    <path d="M780 520H787" />
+    <path d="M967 520H974" />
+  </g>
+  <g font-family="DM Sans,Segoe UI,sans-serif">
+    <text x="66" y="489" fill="#ff9a86" font-size="12" font-weight="700">01</text>
+    <text x="66" y="523" fill="#f7f4fb" font-size="18" font-weight="600">Question</text>
+    <text x="66" y="550" fill="#aaa2b0" font-size="13">user query</text>
+    <text x="253" y="489" fill="#ff9a86" font-size="12" font-weight="700">02</text>
+    <text x="253" y="523" fill="#f7f4fb" font-size="18" font-weight="600">Query vector</text>
+    <text x="253" y="550" fill="#aaa2b0" font-size="13">question embedded</text>
+    <text x="440" y="489" fill="#ff9a86" font-size="12" font-weight="700">03</text>
+    <text x="440" y="523" fill="#f7f4fb" font-size="18" font-weight="600">Matches</text>
+    <text x="440" y="550" fill="#aaa2b0" font-size="13">similar chunks</text>
+    <text x="627" y="489" fill="#ff9a86" font-size="12" font-weight="700">04</text>
+    <text x="627" y="523" fill="#f7f4fb" font-size="18" font-weight="600">Context</text>
+    <text x="627" y="550" fill="#aaa2b0" font-size="13">query + passages</text>
+    <text x="814" y="489" fill="#ff9a86" font-size="12" font-weight="700">05</text>
+    <text x="814" y="523" fill="#f7f4fb" font-size="18" font-weight="600">Language model</text>
+    <text x="814" y="550" fill="#aaa2b0" font-size="13">generates a response</text>
+    <text x="1001" y="489" fill="#ff9a86" font-size="12" font-weight="700">06</text>
+    <text x="1001" y="523" fill="#f7f4fb" font-size="18" font-weight="600">Answer</text>
+    <text x="1001" y="550" fill="#aaa2b0" font-size="13">ideally with sources</text>
+  </g>
+</svg>
